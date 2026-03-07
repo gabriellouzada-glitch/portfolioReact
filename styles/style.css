@@ -1,0 +1,205 @@
+/* Reset básico e configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Estilização do cabeçalho */
+header {
+    background: linear-gradient(135deg, #1a0000 0%, #330000 100%);
+    padding: 40px 20px;
+    border-bottom: 3px solid #cc0000;
+    box-shadow: 0 4px 15px rgba(204, 0, 0, 0.3);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #cc0000;
+    box-shadow: 0 0 25px rgba(204, 0, 0, 0.7);
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.header-container h1 {
+    font-size: 2.8em;
+    color: #cc0000;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    margin: 0;
+}
+
+.header-container .subtitle {
+    font-size: 1.3em;
+    color: #e0e0e0;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Container principal */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Estilização das seções */
+section {
+    background-color: #1a1a1a;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 4px solid #cc0000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+section h2 {
+    color: #cc0000;
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+section p {
+    font-size: 1.1em;
+    color: #d0d0d0;
+    text-align: justify;
+}
+
+/* Estilização da lista de conhecimentos */
+#conhecimentos ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#conhecimentos li {
+    background-color: #0a0a0a;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border-left: 3px solid #cc0000;
+    border-radius: 4px;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+#conhecimentos li:hover {
+    background-color: #330000;
+    transform: translateX(10px);
+    border-left-color: #ff0000;
+}
+
+/* Estilização da tabela de projetos */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table thead {
+    background-color: #cc0000;
+    color: #ffffff;
+}
+
+table th {
+    padding: 15px;
+    text-align: left;
+    font-size: 1.1em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table tbody tr {
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #333333;
+    transition: background-color 0.3s ease;
+}
+
+table tbody tr:hover {
+    background-color: #1a0000;
+}
+
+table td {
+    padding: 15px;
+    color: #d0d0d0;
+    border: 1px solid #333333;
+}
+
+/* Estilização da seção de contato */
+.contato-links p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.contato-links a {
+    color: #cc0000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.contato-links a:hover {
+    color: #ff0000;
+    text-decoration: underline;
+}
+
+/* Estilização do rodapé */
+footer {
+    background-color: #0a0a0a;
+    color: #808080;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #cc0000;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 0.9em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .profile-photo {
+        width: 140px;
+        height: 140px;
+    }
+
+    .header-container h1 {
+        font-size: 2em;
+    }
+
+    .header-container .subtitle {
+        font-size: 1.1em;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 1.5em;
+    }
+
+    table th, table td {
+        padding: 10px;
+        font-size: 0.9em;
+    }
+}
