@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ──────────────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #060609;
+    color: #ffffff;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Hide default cursor only for pointer devices (desktops) */
+  @media (hover: hover) and (pointer: fine) {
+    * { cursor: none !important; }
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar       { width: 5px; }
+  ::-webkit-scrollbar-track { background: #0a0a0e; }
+  ::-webkit-scrollbar-thumb { background: #cc0000; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #ff3333; }
+
+  ::selection {
+    background: rgba(204, 0, 0, 0.35);
+    color: #fff;
+  }
+}
+
+/* ── Component helpers ─────────────────────────────────────────────────────── */
+@layer components {
+  /* Glassmorphism card */
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  /* Animated gradient text */
+  .text-gradient {
+    background: linear-gradient(135deg, #ffffff 0%, #cc0000 50%, #ff6666 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-red {
+    background: linear-gradient(135deg, #cc0000 0%, #ff4444 60%, #ff9999 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Neon glow utility */
+  .glow-red {
+    box-shadow: 0 0 30px rgba(204, 0, 0, 0.3), 0 0 60px rgba(204, 0, 0, 0.1);
+  }
+
+  /* Section divider line */
+  .divider-gradient {
+    background: linear-gradient(90deg, transparent, rgba(204,0,0,0.4), transparent);
+    height: 1px;
+  }
+}
+
+/* ── Utility extras ────────────────────────────────────────────────────────── */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
